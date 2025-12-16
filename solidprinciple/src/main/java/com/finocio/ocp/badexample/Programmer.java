@@ -1,4 +1,4 @@
-package com.finocio.ocp;
+package com.finocio.ocp.badexample;
 
 public class Programmer {
 
