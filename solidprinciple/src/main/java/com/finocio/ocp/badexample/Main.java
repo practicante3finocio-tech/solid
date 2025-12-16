@@ -1,4 +1,4 @@
-package com.finocio.ocp;
+package com.finocio.ocp.badexample;
 
 public class Main {
     public static void main(String[] args) {
